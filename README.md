@@ -1,14 +1,34 @@
+<div align="center">
+
+<img src="assets/titan-preview.png" width="220" alt="TITAN Logo">
+
 # TITAN
 
-### Android Automation, Touch Scripting, Gaming Optimization and ESP32 Toolkit
+### ADVANCED ANDROID CONTROL CENTER
 
-TITAN is an all-in-one Android control center designed to bring automation, terminal access, gaming utilities and hardware tools into a single application.
+**Automation · Touch Scripting · Gaming Optimization · ESP32 Toolkit**
+
+Built for Android.
+
+<br>
+
+[DOWNLOAD APK](release/TITAN.apk) · [USER MANUAL](release/TITAN_User_Manual.pdf) · [SOURCE CODE](https://github.com/Ffee2/TITAN-v1-)
+
+<br>
+
+| VERSION | PLATFORM | STATUS |
+|:---:|:---:|:---:|
+| 1.0 | ANDROID | AVAILABLE |
+
+</div>
 
 ---
 
 ## Overview
 
-TITAN combines multiple utilities in one Android application, providing tools for device interaction, automation, system control and ESP32 development.
+TITAN is an all-in-one Android control center combining automation, terminal access, gaming utilities, device interaction and ESP32 hardware tools.
+
+Designed to bring multiple powerful utilities together in one application.
 
 ## Features
 
@@ -17,24 +37,23 @@ TITAN combines multiple utilities in one Android application, providing tools fo
 - Live command output
 - ttyd terminal integration
 - Reusable command snippets
-- Command log export
 - Clipboard integration
+- Command log export
 
-### Touch Engine and Scripting
+### Touch Engine
 - Automated taps and swipes
 - Hold, type and scroll actions
 - Configurable delays
 - Pixel and text detection
 - Loops and variables
-- Reusable automation scripts
+- Reusable scripts
 
 ### Gaming Optimization
 - Refresh rate controls
 - Resolution configuration
 - ADB and Shizuku integration
-- Gaming-focused device controls
 
-### Jobs and Automation
+### Automation
 - Scheduled jobs
 - Automation triggers
 - Background task management
@@ -43,103 +62,85 @@ TITAN combines multiple utilities in one Android application, providing tools fo
 - Floating cursors
 - Custom dock
 - Edge panel
-- Widgets and Quick Settings integration
+- Widgets and Quick Settings
 - Alerts and notifications
 
 ### ESP32 Toolkit
 - USB OTG integration
 - Firmware flashing
-- Flash erase and read operations
+- Flash erase and read
 - Serial monitoring
 
 ### Swarm
 - Visual webpage reconstruction tools
 
 ### Diagnostics
-- Built-in Doctor diagnostics
+- Built-in Doctor
 - Permission checks
 - Feature troubleshooting
-
----
-
-## Downloads
-
-| File | Description |
-|---|---|
-| [TITAN.apk](release/TITAN.apk) | Android application |
-| [User Manual](release/TITAN_User_Manual.pdf) | Documentation in PDF format |
-
-For future releases, visit the [GitHub Releases](https://github.com/Ffee2/TITAN-v1-/releases) page.
 
 ---
 
 ## Installation
 
 1. Download `TITAN.apk`.
-2. Open the downloaded APK on your Android device.
-3. Allow installation from the file manager if Android requests permission.
+2. Open the APK on your Android device.
+3. Allow installation from your file manager if requested.
 4. Install and launch TITAN.
-5. Run Doctor to check the application setup.
+5. Run Doctor to check the setup.
 6. Grant permissions required by individual features.
 
-### Requirements
+## Requirements
 
 - Android 8.0 or later
-- Termux for terminal-related integrations
-- Termux:API for supported Android integration commands
-- USB OTG support for compatible ESP32 hardware operations
+- Termux for terminal integrations
+- Termux:API for supported integrations
+- USB OTG for compatible ESP32 operations
 
 Some features require additional permissions or supporting applications.
 
----
-
 ## Documentation
 
-Read the [TITAN User Manual](release/TITAN_User_Manual.pdf) for detailed instructions and feature information.
-
----
+Read the [TITAN User Manual](release/TITAN_User_Manual.pdf) for detailed instructions.
 
 ## Project Information
 
 | Property | Details |
-|---|---|
+|:---|:---|
 | Project | TITAN |
 | Package | `com.titan.app` |
 | APK Version | 1.0 |
 | Platform | Android |
 | Minimum Android | 8.0 |
-| Architecture | Android application |
-
----
+| Type | Android application |
 
 ## Repository Structure
 
-    TITAN-v1-/
-    ├── README.md
-    ├── LICENSE
-    └── release/
-        ├── TITAN.apk
-        └── TITAN_User_Manual.pdf
+```text
+TITAN-v1-/
+├── assets/
+│   └── titan-preview.png
+├── release/
+│   ├── TITAN.apk
+│   └── TITAN_User_Manual.pdf
+├── LICENSE
+└── README.md
+```
 
----
+## Security
 
-## Security and Permissions
-
-TITAN uses Android permissions and supporting integrations for individual features. Review permission requests before granting access.
-
-Only use automation and hardware features on devices and systems you own or are authorized to manage.
-
----
+Review permission requests before granting access. Use automation and hardware features only on devices and systems you own or are authorized to manage.
 
 ## License
 
-See the [LICENSE](LICENSE) file for licensing information.
+See [LICENSE](LICENSE) for licensing information.
 
 ---
 
-## Repository
+<div align="center">
 
-Source and release files:
+**TITAN — One Application. Multiple Capabilities.**
 
-https://github.com/Ffee2/TITAN-v1-
+[GitHub Repository](https://github.com/Ffee2/TITAN-v1-)
 
+</div>
